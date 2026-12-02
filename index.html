@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Para ti 🖤</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0b14;--bg2:#2a1740;--card:#1a1524;--tx:#f3eef9;--mu:#a89cbd;--ac:#ff8fcf;--ac2:#b78cff;--paper:#fbf6f1;--ink:#3b2a3f;
+--disp:"Cormorant Garamond",Georgia,serif;--hand:"Caveat","Segoe Script",cursive;--body:Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 0,var(--bg2) 0,var(--bg) 58%) fixed;color:var(--tx);font:16px/1.5 var(--body);padding:28px 16px 56px;overflow-x:hidden}
+main{max-width:560px;margin:auto;position:relative;z-index:2}
+#hearts{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+#hearts i{position:absolute;bottom:-40px;font-style:normal;opacity:0;animation:rise linear infinite;filter:drop-shadow(0 0 6px #ff8fcf66)}
+@keyframes rise{0%{transform:translateY(0) translateX(0) scale(.7);opacity:0}12%{opacity:.55}50%{transform:translateY(-55vh) translateX(18px) scale(1)}100%{transform:translateY(-115vh) translateX(-14px) scale(1.1);opacity:0}}
+h1{font:italic 700 44px/1.05 var(--disp);text-align:center;margin:10px 0 6px;color:var(--ac);text-wrap:balance;text-shadow:0 0 28px #ff8fcf55}
+h1 span{display:inline-block;animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.22)}28%{transform:scale(1)}42%{transform:scale(1.14)}}
+.sub{text-align:center;color:var(--mu);font-size:15px;margin-bottom:28px}
+.card{background:var(--card);border:1px solid #33284a;border-radius:18px;padding:18px;margin-bottom:18px;position:relative;overflow:hidden}
+.card h2{margin:0 0 4px;font:italic 700 26px/1.1 var(--disp)}
+.day{color:var(--ac2);font:12px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.lock{display:flex;align-items:center;gap:10px;color:var(--mu);font-size:14px;margin-top:6px}
+.lock b{font-size:26px}
+.card.locked .body{display:none}.card:not(.locked) .lock{display:none}
+.card.locked{opacity:.8}.card.locked .reveal{display:none}
+.card.just{animation:pop 1s ease}
+@keyframes pop{0%{box-shadow:0 0 0 0 #ff8fcf99}100%{box-shadow:0 0 0 28px #ff8fcf00}}
+.btn{display:inline-block;margin-top:12px;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#14101c;padding:11px 18px;border-radius:999px;text-decoration:none;font:700 14px system-ui,sans-serif}
+.btn:focus-visible,.pol:focus-visible,.lb button:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+audio{width:100%;margin-top:12px}
+.msg{white-space:pre-line;margin-top:8px;font-size:17px}
+.hint{text-align:center;color:var(--mu);font-size:13px;margin-top:24px}
+#galeria{position:relative;z-index:2;max-width:560px;margin:auto}#galeria[hidden]{display:none}
+.gwrap{padding:0 2px}.gt{font-size:36px;margin:6px 0 4px}.back{display:inline-block;color:var(--ac);text-decoration:none;font:600 15px system-ui,sans-serif;padding:8px 2px}.back:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.intro{font:italic 500 22px/1.3 var(--disp);text-align:center;margin:10px 8px 26px;color:#ffd6ec;text-wrap:balance}
+.wall{display:flex;flex-direction:column;padding:0 4px 8px}
+.pol{background:var(--paper);padding:11px 11px 6px;width:min(82%,310px);box-shadow:0 10px 26px #0009,0 2px 4px #0006;border:0;border-radius:3px;cursor:pointer;position:relative;margin:0 0 34px;color:var(--ink);text-align:center;font:inherit;
+transform:translateY(26px) rotate(var(--r)) scale(.96);transition:transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.pol:nth-child(odd){align-self:flex-start;--r:-2.6deg}
+.pol:nth-child(even){align-self:flex-end;--r:2.4deg}
+.pol:nth-child(3n){--r:1.2deg}
+.pol.in{transform:translateY(0) rotate(var(--r)) scale(1)}
+.pol:hover{box-shadow:0 16px 34px #000b,0 0 22px #ff8fcf55}
+.pol::before{content:"";position:absolute;top:-13px;left:50%;width:78px;height:26px;margin-left:-39px;background:#ff8fcf80;transform:rotate(-3deg);box-shadow:0 1px 3px #0004}
+.pol:nth-child(even)::before{background:#b78cff80;transform:rotate(4deg)}
+.pol .ph{display:block;width:100%;background:#2a2238;overflow:hidden}
+.pol img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(.9) contrast(.8) brightness(1.5) sepia(.3);transition:filter 2.2s ease .35s}
+.pol.in img{filter:none}
+.pol .cap{display:block;font:700 25px/1.15 var(--hand);padding:10px 4px 6px;text-wrap:balance}
+.pol .n{position:absolute;right:9px;bottom:6px;font:12px system-ui,sans-serif;color:#b6a8bb}
+.fin{text-align:center;padding:10px 12px 18px}
+.big{font-size:72px;display:inline-block;animation:beat 1.6s ease-in-out infinite;filter:drop-shadow(0 0 18px #ff4fa8aa)}
+.fin p{font:italic 700 30px/1.15 var(--disp);color:var(--ac);margin:8px 0 0;text-wrap:balance}
+.fin small{display:block;color:var(--mu);margin-top:6px}
+.lb{position:fixed;inset:0;background:#07040bf2;z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb .fr{background:var(--paper);padding:12px 12px 8px;max-width:min(94vw,640px);border-radius:3px;box-shadow:0 20px 60px #000}
+.lb img{display:block;max-width:100%;max-height:68vh;margin:auto}
+.lb .c{font:700 30px/1.2 var(--hand);color:var(--ink);text-align:center;padding:10px 6px 4px}
+.lb .bar{display:flex;gap:14px;margin-top:16px}
+.lb button{background:#ffffff18;color:#fff;border:1px solid #ffffff44;border-radius:999px;padding:10px 20px;font:600 15px system-ui,sans-serif;cursor:pointer}
+.burst{position:fixed;pointer-events:none;z-index:60;font-size:22px;animation:burst 1.1s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) scale(1.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){#hearts,.burst{display:none}h1 span,.big{animation:none}.pol{transition:none;transform:rotate(var(--r))}.pol img{transition:none;filter:none}}
+</style></head><body>
+<div id="hearts" aria-hidden="true"></div>
+<main>
+<h1><span>🖤</span> Para ti <span>🖤</span></h1>
+<div class="sub">Algunas sorpresas se abren escaneando un código.</div>
+
+<section class="card locked" id="playlist">
+  <div class="reveal"><div class="day">Día 9</div><h2>🎵 Nuestra playlist</h2></div>
+  <div class="lock"><b>🔒</b> Sorpresa · escanea el código para abrir</div>
+  <div class="body">
+    <div class="msg" id="t-playlist"></div>
+    <a class="btn" id="l-playlist" target="_blank" rel="noopener">Abrir en Spotify</a>
+  </div>
+</section>
+
+<section class="card locked" id="notavoz">
+  <div class="reveal"><div class="day">Día 22</div><h2>🎙️ Una nota para ti</h2></div>
+  <div class="lock"><b>🔒</b> Sorpresa · escanea el código para abrir</div>
+  <div class="body">
+    <div class="msg" id="t-notavoz"></div>
+    <audio controls preload="none" src="nota.mp3"></audio>
+  </div>
+</section>
+
+<section class="card locked" id="fotos">
+  <div class="reveal"><div class="day">Día 21</div><h2>📸 Nuestros recuerdos</h2></div>
+  <div class="lock"><b>🔒</b> Sorpresa · escanea el código para abrir</div>
+  <div class="body">
+    <div class="msg" id="t-fotoscard"></div>
+    <a class="btn" href="#galeria">Ver nuestros recuerdos 📸</a>
+  </div>
+</section>
+
+<section class="card locked" id="navidad">
+  <div class="reveal"><div class="day">Día 24</div><h2>🎄 Feliz Navidad</h2></div>
+  <div class="lock"><b>🔒</b> Sorpresa · escanea el código para abrir</div>
+  <div class="body"><div class="msg" id="t-navidad"></div></div>
+</section>
+
+<div class="hint">Hecho con cariño 🖤</div>
+</main>
+
+<section id="galeria" hidden>
+  <div class="gwrap">
+    <a class="back" href="#fotos">← Volver</a>
+    <h1 class="gt"><span>💖</span> Nuestros recuerdos <span>💖</span></h1>
+    <div class="intro" id="t-fotos"></div>
+    <div class="wall" id="wall"></div>
+    <div class="fin"><span class="big">💖</span><p id="t-fin"></p><small>Toca una foto para verla grande</small></div>
+  </div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <div class="fr"><img id="lbi" alt=""><div class="c" id="lbc"></div></div>
+  <div class="bar"><button id="lbp" aria-label="Foto anterior">←</button><button id="lbx">Cerrar</button><button id="lbn" aria-label="Foto siguiente">→</button></div>
+</div>
+
+<script>
+// ===== EDITA AQUÍ =====
+const C={
+ playlist:{texto:"Canciones que me recuerdan a ti. Dale play cuando quieras.",link:"https://open.spotify.com/playlist/369QFBfSB2ZMPOo0dmeEoL"},
+ notavoz:{texto:"Quise decírtelo con mi voz."},
+ fotos:{card:"Un álbum de polaroids con nuestros momentos favoritos.",texto:"Cada foto es un pedacito de lo que más quiero en la vida.",fin:"Y lo que falta, lo vivimos juntos."},
+ navidad:{texto:"Gracias por este año, mi niña hermosa.\nTe amo.\n\n— Andrés"}
+};
+// [numero, pie de foto, ancho, alto]
+const P=[[1, "En mi película tú eres la protagonista", 1000, 1000], [2, "Y yo, tu espectador, admirándote", 1000, 1000], [3, "Contigo la vida se siente como una película romántica", 1000, 1000], [4, "Todo brilla, pero tú más, mi reina", 1000, 1000], [5, "Solo contigo me siento cómodo para ser así de cursi", 1000, 1000], [6, "Cada minutico contigo es más alegría para mí", 1000, 1000], [7, "Mi niña bonita bajo mil luces", 1000, 750], [8, "Me prepararon para amarte bien", 1000, 750], [9, "No prometo eternidades perfectas, pero sí momentos reales", 1000, 750], [10, "Tus ojos, y mi paz", 750, 1000], [11, "Te amo, y me gustó mucho estar contigo", 1000, 750], [12, "Quisiera viajar al futuro: dormirás en mis brazos todos los días", 750, 1000], [13, "Salió movida, pero a mí me encanta", 750, 1000], [14, "Me gustó mucho esta noche, amor", 1000, 750], [15, "Cualquier lugar es perfecto si estás a mi lado", 750, 1000], [16, "Dos miradas, un mismo lugar seguro", 1000, 750], [17, "Mi niña bonita, mi luz de esa noche", 750, 1000], [18, "Me hizo feliz que me pidieras acelerar la moto", 1000, 564], [19, "Un corazón con casco y todo", 562, 1000], [20, "Escondida en mi abrazo, y yo feliz", 564, 1000], [21, "Mi niña bonita, tan tierna con su saco de cerezas", 1000, 564], [22, "Me trae bobo, y se nota", 750, 1000], [23, "Te amo mucho mucho mucho", 750, 1000], [24, "Contigo todo se calma", 750, 1000], [25, "Dormido en tu hombro, despierto en tu sonrisa", 1000, 750], [26, "Azul, silencio y tú: mi calma", 1000, 750], [27, "Mi reina preciosa", 750, 1000], [28, "Cómo es posible que seas tan perfecta, me encantas", 750, 1000], [29, "Palomitas, cine y tú", 1000, 750], [30, "Gafas 3D, y solo te veo a ti", 1000, 750], [31, "Mientras me lleves de la mano, voy a donde sea", 562, 1000], [32, "Hermosa como de película, mi niña bonita", 750, 1000], [33, "Sin ti el tiempo es eterno, contigo pasa en un parpadeo", 750, 1000], [34, "Rema hacia donde quieras, mi amor, yo te sigo", 750, 1000], [35, "Me gustas demasiado, ¿ya te lo dije hoy?", 750, 1000], [36, "Contigo hasta un bus se vuelve un viaje bonito", 1000, 750], [37, "Cerquita, aunque el camino sea largo", 1000, 750], [38, "Tu sonrisa, y yo sin poder dejar de verla", 1000, 750], [39, "Tardes de pasto, de calma y de tu sonrisa", 1000, 750], [40, "Mi lugar seguro desde entonces", 1000, 750], [41, "Esa carita tuya me trae bobo", 1000, 563], [42, "Tu cumpleaños, mi noche favorita del año", 750, 1000], [43, "Luces azules, y la más linda eres tú", 750, 1000], [44, "Nada brilla como tú en tu día", 750, 1000], [45, "Con gorrito navideño y todo, mi niña bonita", 750, 1000], [46, "Mi Mamá Noel favorita", 750, 1000], [47, "Feliz cumpleaños, mi vida", 750, 1000], [48, "Quedarme a tu lado es mi mejor deseo", 750, 1000], [49, "Tu sonrisa ilumina más que todas esas luces", 750, 1000], [50, "Gracias por estar", 750, 1000], [51, "Tus besos son lo más rico de mi vida", 750, 1000], [52, "Mi lugar seguro, mi refugio", 1000, 750], [53, "Tranquilos, juntos, sin prisa", 1000, 750], [54, "Un beso tuyo y se detiene el cielo", 1000, 750], [55, "De paseo en moto con mi reina", 1000, 750], [56, "Con todo el pueblo a nuestros pies", 1000, 750], [57, "Casco con casco, corazón con corazón", 1000, 750], [58, "Me encanta ser aletoso cuando voy por ti", 1000, 750], [59, "Tu sonrisa de media tarde, mi cosa favorita", 750, 1000], [60, "Mimos de viernes en la tarde", 750, 1000], [61, "Cerquita, y sin ganas de levantarnos", 750, 1000], [62, "Eres mi crush y te quiero enamorar todos los días", 1000, 750], [63, "Eres lo más hermoso de mi vida", 1000, 750], [64, "Y yo, sin dejar de mirarte", 1000, 750], [65, "Reírme contigo es mi parte favorita del día", 1000, 750], [66, "Un pueblito, una plaza y tú", 750, 1000], [67, "Gracias por llenar de alegría cada minutico", 750, 1000], [68, "Mi lugar seguro, con iglesia y todo", 750, 1000], [69, "Un beso en la plaza y el mundo se calla", 750, 1000], [70, "Las luces de la ciudad no brillan como tú", 1000, 750], [71, "Contigo hasta una noche fría se siente tibia", 1000, 750], [72, "Besos bajo sombrillas y luces", 1000, 750], [73, "14 de febrero contigo, mi vida", 564, 1000], [74, "Contigo hasta la cena sabe más rico", 564, 1000], [75, "Me gustas demasiado, no sabes cuánto", 564, 1000], [76, "Mi cabeza en tu hombro, mi domingo perfecto", 564, 1000], [77, "Mi niña de negro, mi todo", 564, 1000], [78, "¿Vas a caminar o a robar miradas?", 564, 1000], [79, "Te ves hermosa, y lo sabes", 564, 1000], [80, "Siempre tú", 564, 1000], [81, "Mi reina, versión noche", 564, 1000], [82, "Un besito en tu mejilla, mi reina hermosa", 564, 1000], [83, "Me escondo en la capucha, pero a ti siempre te encuentro", 750, 1000], [84, "Tú eres mi película favorita", 1000, 750], [85, "Admiro más tu cara que la pantalla", 1000, 750], [86, "Noche de concierto contigo", 1000, 750], [87, "Luces moradas y tu carita de ternura", 1000, 750], [88, "Una noche para recordar", 750, 1000]];
+// ======================
+const ids=["playlist","notavoz","fotos","navidad"];
+let U={};try{U=JSON.parse(localStorage.getItem("adv-u")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("adv-u",JSON.stringify(U))}catch(e){}};
+["playlist","notavoz","navidad"].forEach(k=>document.getElementById("t-"+k).textContent=C[k].texto);
+document.getElementById("t-fotoscard").textContent=C.fotos.card;
+document.getElementById("t-fotos").textContent=C.fotos.texto;
+document.getElementById("t-fin").textContent=C.fotos.fin;
+document.getElementById("l-playlist").href=C.playlist.link;
+
+const H=document.getElementById("hearts"),hs=["💗","💖","🖤","💜","🤍","💕"];
+for(let i=0;i<16;i++){const e=document.createElement("i");e.textContent=hs[i%hs.length];
+ e.style.left=(Math.random()*96)+"%";e.style.fontSize=(14+Math.random()*20)+"px";
+ e.style.animationDuration=(11+Math.random()*12)+"s";e.style.animationDelay=(-Math.random()*20)+"s";H.appendChild(e)}
+
+const wall=document.getElementById("wall");
+const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.15}):null;
+P.forEach((p,idx)=>{
+ const b=document.createElement("button");b.className="pol";b.type="button";b.setAttribute("aria-label","Ampliar foto: "+p[1]);
+ const ph=document.createElement("span");ph.className="ph";
+ const r=p[3]/p[2];ph.style.aspectRatio=(r>1.35?"3/4":(r<.62?"3/4":p[2]+"/"+p[3]));
+ const im=new Image();im.src="fotos/"+p[0]+".jpg";im.alt=p[1];im.loading="lazy";im.onerror=()=>b.remove();
+ if(r>1.35)im.style.objectPosition="50% 50%";if(r>1.35)ph.style.aspectRatio=p[2]+"/"+p[3];
+ ph.appendChild(im);
+ const c=document.createElement("span");c.className="cap";c.textContent=p[1];
+ const n=document.createElement("span");n.className="n";n.textContent=String(idx+1).padStart(2,"0");
+ b.append(ph,c,n);b.onclick=e=>{burst(e.clientX,e.clientY);show(idx)};
+ wall.appendChild(b);if(io)io.observe(b);else b.classList.add("in");
+});
+
+const lb=document.getElementById("lb"),lbi=document.getElementById("lbi"),lbc=document.getElementById("lbc");let cur=0;
+function show(i){cur=(i+P.length)%P.length;lbi.src="fotos/"+P[cur][0]+".jpg";lbi.alt=P[cur][1];lbc.textContent=P[cur][1];lb.classList.add("on");document.body.style.overflow="hidden"}
+function hide(){lb.classList.remove("on");document.body.style.overflow=""}
+document.getElementById("lbx").onclick=hide;
+document.getElementById("lbp").onclick=()=>show(cur-1);
+document.getElementById("lbn").onclick=()=>show(cur+1);
+lb.addEventListener("click",e=>{if(e.target===lb)hide()});
+addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")hide();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+function burst(x,y){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ for(let i=0;i<7;i++){const s=document.createElement("span");s.className="burst";s.textContent=hs[i%hs.length];
+  s.style.left=x+"px";s.style.top=y+"px";s.style.setProperty("--dx",(Math.random()*160-80)+"px");s.style.setProperty("--dy",(-40-Math.random()*120)+"px");
+  document.body.appendChild(s);setTimeout(()=>s.remove(),1200)}}
+
+function open(k,anim){const el=document.getElementById(k);if(!el)return;el.classList.remove("locked");if(anim){el.classList.add("just");el.scrollIntoView({behavior:"smooth",block:"start"})}}
+const mainEl=document.querySelector("main"),gal=document.getElementById("galeria");
+function route(){const h=location.hash.slice(1).toLowerCase();
+ if(h==="galeria"&&!document.getElementById("fotos").classList.contains("locked")){mainEl.hidden=true;gal.hidden=false;scrollTo(0,0);return}
+ mainEl.hidden=false;gal.hidden=true;hide();
+ if(h==="todo"){ids.forEach(k=>open(k,false));return}
+ if(ids.includes(h)){U[h]=1;save();open(h,true)}}
+ids.forEach(k=>{if(U[k])open(k,false)});
+if(location.hash.toLowerCase()==="#todo")ids.forEach(k=>open(k,false));
+route();addEventListener("hashchange",route);
+</script></body></html>

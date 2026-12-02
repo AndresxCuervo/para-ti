@@ -215,6 +215,7 @@ transform:translateY(26px) rotate(var(--r)) scale(.96);transition:transform .9s 
   <div class="gwrap">
     <a class="back" href="#fotos">← Volver</a>
     <h1 class="gt"><span>💖</span> Nuestros recuerdos <span>💖</span></h1>
+    <div id="music" style="margin:0 0 14px"><div id="spembed"></div></div>
     <div class="intro" id="t-fotos"></div>
     <div class="wall" id="wall"></div>
     <div class="fin"><span class="big">💖</span><p id="t-fin"></p><small>Toca una foto para verla grande</small></div>
@@ -282,10 +283,18 @@ function burst(x,y){if(matchMedia("(prefers-reduced-motion:reduce)").matches)ret
   document.body.appendChild(s);setTimeout(()=>s.remove(),1200)}}
 
 function open(k,anim){const el=document.getElementById(k);if(!el)return;el.classList.remove("locked");if(anim){el.classList.add("just");el.scrollIntoView({behavior:"smooth",block:"start"})}}
+
+/* música de la galería (Spotify) */
+let spCtl=null,spWant=false,spLoaded=false;
+window.onSpotifyIframeApiReady=function(API){
+ API.createController(document.getElementById("spembed"),{uri:"spotify:playlist:369QFBfSB2ZMPOo0dmeEoL",width:"100%",height:80},function(c){spCtl=c;if(spWant)c.play()})};
+function musica(on){spWant=on;
+ if(on&&!spLoaded){spLoaded=true;const t=document.createElement("script");t.src="https://open.spotify.com/embed/iframe-api/v1";t.async=true;document.body.appendChild(t)}
+ else if(spCtl){try{on?spCtl.play():spCtl.pause()}catch(e){}}}
 const mainEl=document.querySelector("main"),gal=document.getElementById("galeria");
 function route(){const h=location.hash.slice(1).toLowerCase();
- if(h==="galeria"&&!document.getElementById("fotos").classList.contains("locked")){mainEl.hidden=true;gal.hidden=false;scrollTo(0,0);return}
- mainEl.hidden=false;gal.hidden=true;hide();
+ if(h==="galeria"&&!document.getElementById("fotos").classList.contains("locked")){mainEl.hidden=true;gal.hidden=false;scrollTo(0,0);musica(true);return}
+ mainEl.hidden=false;gal.hidden=true;hide();musica(false);
  if(h==="todo"){ids.forEach(k=>open(k,false));return}
  if(ids.includes(h)){U[h]=1;save();open(h,true)}}
 ids.forEach(k=>{if(U[k])open(k,false)});

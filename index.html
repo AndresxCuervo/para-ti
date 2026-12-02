@@ -272,9 +272,7 @@ const mainEl=document.querySelector("main"),gal=document.getElementById("galeria
 function route(){const h=location.hash.slice(1).toLowerCase();
  if(h==="galeria"&&!document.getElementById("fotos").classList.contains("locked")){mainEl.hidden=true;gal.hidden=false;scrollTo(0,0);musica(true);return}
  mainEl.hidden=false;gal.hidden=true;hide();musica(false);
- if(h==="todo"){ids.forEach(k=>open(k,false));return}
  if(ids.includes(h)){U[h]=1;save();open(h,true)}}
 ids.forEach(k=>{if(U[k])open(k,false)});
-if(location.hash.toLowerCase()==="#todo")ids.forEach(k=>open(k,false));
 route();addEventListener("hashchange",route);
 </script></body></html>

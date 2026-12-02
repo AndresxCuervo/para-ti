@@ -66,6 +66,27 @@ transform:translateY(26px) rotate(var(--r)) scale(.96);transition:transform .9s 
 .burst{position:fixed;pointer-events:none;z-index:60;font-size:22px;animation:burst 1.1s ease-out forwards}
 @keyframes burst{to{transform:translate(var(--dx),var(--dy)) scale(1.4);opacity:0}}
 @media (prefers-reduced-motion:reduce){#hearts,.burst{display:none}h1 span,.big{animation:none}.pol{transition:none;transform:rotate(var(--r))}.pol img{transition:none;filter:none}}
+
+.vale .ticket{position:relative;margin:6px auto 0;max-width:340px;border-radius:18px;padding:14px 14px 16px;color:#2b2140;text-align:center;background:linear-gradient(160deg,var(--v1),var(--v2));box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.vale .ticket:before,.vale .ticket:after{content:"";position:absolute;top:58%;width:22px;height:22px;border-radius:50%;background:var(--card)}
+.vale .ticket:before{left:-11px}.vale .ticket:after{right:-11px}
+.vale .tk-top{font:700 .7rem var(--body);letter-spacing:.28em;color:#fff;opacity:.9}
+.vale .art{background:rgba(255,255,255,.18);border-radius:14px;margin:8px 0;padding:4px}.vale .art svg{width:100%;height:auto;display:block;overflow:visible}
+.vale .tk-title{font:600 1.6rem var(--disp);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+.vale .tk-cut{border-top:3px dashed rgba(255,255,255,.8);margin:10px 4px}
+.vale .tk-txt{background:rgba(255,255,255,.88);border-radius:12px;padding:10px 12px;font:1.05rem/1.4 var(--hand)}
+.vale .tk-note{font:.75rem var(--body);color:#fff;margin-top:8px;opacity:.95}
+.vale .tk-from{font:1.2rem var(--hand);color:#fff;margin-top:6px}
+.vale .tw{animation:vtw 2s ease-in-out infinite}.vale .d2{animation-delay:.6s}.vale .d3{animation-delay:1.2s}
+.vale .bob{animation:vbob 2.2s ease-in-out infinite}.vale .float{animation:vbob 3.5s ease-in-out infinite}
+.vale .sway{animation:vsway 2.4s ease-in-out infinite}.vale .glow{animation:vtw 2.6s ease-in-out infinite}
+.vale .steam{animation:vbob 2s ease-in-out infinite}.vale .drip{animation:vdrip 2.4s ease-in infinite}
+.vale .breathe{animation:vbreath 3s ease-in-out infinite}.vale .hands{animation:vbob 1.6s ease-in-out infinite}
+.vale .flame{animation:vtw .9s ease-in-out infinite;transform-origin:26px 90px}.vale .ride{animation:vride 1.4s ease-in-out infinite}
+@keyframes vtw{0%,100%{opacity:.35}50%{opacity:1}}@keyframes vbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes vsway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}@keyframes vdrip{0%{transform:translateY(-4px);opacity:0}40%{opacity:1}100%{transform:translateY(16px);opacity:0}}
+@keyframes vbreath{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}@keyframes vride{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}
+@media(prefers-reduced-motion:reduce){.vale *{animation:none!important}}
 </style></head><body>
 <div id="hearts" aria-hidden="true"></div>
 <main>
@@ -99,10 +120,92 @@ transform:translateY(26px) rotate(var(--r)) scale(.96);transition:transform .9s 
   </div>
 </section>
 
-<section class="card locked" id="navidad">
-  <div class="reveal"><h2>🎄 Feliz Navidad</h2></div>
+<section class="card locked vale" id="vale-peli" style="--v1:#7a5cff;--v2:#ff8fcf">
+  <div class="reveal"><h2>🎟️ Noche de película</h2></div>
   <div class="lock"><b>🔒</b> Sorpresa · escanea el código para abrir</div>
-  <div class="body"><div class="msg" id="t-navidad"></div></div>
+  <div class="body">
+    <div class="ticket">
+      <div class="tk-top">VALE ESPECIAL</div>
+      <div class="art"><svg viewBox="0 0 200 130" role="img" aria-label="Noche de película bajo una cobija"><g fill="#ffe27a"><circle class="tw" cx="20" cy="22" r="3"/><circle class="tw d2" cx="150" cy="16" r="2.5"/><circle class="tw d3" cx="175" cy="48" r="2"/><circle class="tw d2" cx="40" cy="55" r="2"/></g>
+<path d="M135 14a16 16 0 1 0 14 24 13 13 0 1 1-14-24z" fill="#ffe9a8" class="float"/>
+<rect x="60" y="30" width="80" height="50" rx="6" fill="#2b2140" stroke="#fff" stroke-width="3"/><rect x="66" y="36" width="68" height="38" rx="3" fill="#7a5cff" class="glow"/><text x="100" y="62" font-size="20" text-anchor="middle">🎬</text>
+<path d="M20 125q0-40 40-42h80q40 2 40 42z" fill="#ff8fcf"/><path d="M20 112h160" stroke="#fff" stroke-width="3" stroke-dasharray="6 6" opacity=".7"/>
+<circle cx="78" cy="88" r="13" fill="#ffd9b8"/><circle cx="118" cy="88" r="13" fill="#ffd9b8"/><circle cx="74" cy="86" r="1.8" fill="#333"/><circle cx="82" cy="86" r="1.8" fill="#333"/><circle cx="114" cy="86" r="1.8" fill="#333"/><circle cx="122" cy="86" r="1.8" fill="#333"/><path d="M75 92q3 3 6 0M115 92q3 3 6 0" stroke="#333" fill="none" stroke-linecap="round"/>
+<g class="steam" stroke="#fff" fill="none" stroke-linecap="round" stroke-width="2.5"><path d="M165 70q-5-6 0-12t0-10"/><path d="M174 72q-5-6 0-12t0-10"/></g><rect x="160" y="74" width="22" height="20" rx="4" fill="#8a5a3c"/>
+<text x="30" y="108" font-size="22" class="bob">🍿</text></svg></div>
+      <div class="tk-title">Noche de película</div>
+      <div class="tk-cut"></div>
+      <div class="tk-txt">Una noche de Harry Potter, mi amor, con cobija, chocolate caliente y palomitas. Tú eliges cuál y yo me encargo de todo lo demás.</div>
+      <div class="tk-note">Canjeable cuando tú quieras.</div>
+      <div class="tk-from">— Andrés 🖤</div>
+    </div>
+  </div>
+</section>
+
+<section class="card locked vale" id="vale-helado" style="--v1:#ff8fcf;--v2:#8be0ff">
+  <div class="reveal"><h2>🎟️ Helado juntos</h2></div>
+  <div class="lock"><b>🔒</b> Sorpresa · escanea el código para abrir</div>
+  <div class="body">
+    <div class="ticket">
+      <div class="tk-top">VALE ESPECIAL</div>
+      <div class="art"><svg viewBox="0 0 200 130" role="img" aria-label="Dos helados">
+<g class="tw"><circle cx="30" cy="25" r="3" fill="#fff"/><circle cx="170" cy="30" r="3" fill="#fff"/></g>
+<g class="sway" style="transform-origin:68px 120px"><path d="M50 62l18 58 18-58z" fill="#e8b36b"/><path d="M56 78h24M60 92h16" stroke="#c98f45" stroke-width="2"/><circle cx="68" cy="52" r="24" fill="#ff8fcf"/><circle cx="58" cy="30" r="5" fill="#fff"/><path d="M48 62q4 14 8 0t8 8 8-8 8 6 6-6" fill="#ff8fcf"/><circle cx="60" cy="50" r="2" fill="#333"/><circle cx="76" cy="50" r="2" fill="#333"/><path d="M63 57q5 5 10 0" stroke="#333" fill="none" stroke-linecap="round"/><circle cx="68" cy="26" r="6" fill="#d11a4a"/></g>
+<g class="sway d2" style="transform-origin:132px 120px"><path d="M114 62l18 58 18-58z" fill="#e8b36b"/><path d="M120 78h24M124 92h16" stroke="#c98f45" stroke-width="2"/><circle cx="132" cy="52" r="24" fill="#8be0ff"/><path d="M112 62q4 14 8 0t8 8 8-8 8 6 6-6" fill="#8be0ff"/><circle cx="124" cy="50" r="2" fill="#333"/><circle cx="140" cy="50" r="2" fill="#333"/><path d="M127 57q5 5 10 0" stroke="#333" fill="none" stroke-linecap="round"/><g fill="#5a3a22"><rect x="120" y="34" width="5" height="2" rx="1" transform="rotate(30 122 35)"/><rect x="136" y="32" width="5" height="2" rx="1" transform="rotate(-30 138 33)"/></g></g>
+<path class="drip" d="M80 70q3 8 0 12t0-12" stroke="#ff8fcf" stroke-width="4" fill="none" stroke-linecap="round"/><text x="96" y="22" font-size="18" class="bob">💗</text></svg></div>
+      <div class="tk-title">Helado juntos</div>
+      <div class="tk-cut"></div>
+      <div class="tk-txt">Un helado de los que tú quieras, donde tú quieras, y yo pago. Solo ven, mi reina, y yo me quedo mirándote sonreír.</div>
+      <div class="tk-note">Canjeable cuando tú quieras.</div>
+      <div class="tk-from">— Andrés 🖤</div>
+    </div>
+  </div>
+</section>
+
+<section class="card locked vale" id="vale-masaje" style="--v1:#b78cff;--v2:#ff8fcf">
+  <div class="reveal"><h2>🎟️ Masaje de 20 minutos</h2></div>
+  <div class="lock"><b>🔒</b> Sorpresa · escanea el código para abrir</div>
+  <div class="body">
+    <div class="ticket">
+      <div class="tk-top">VALE ESPECIAL</div>
+      <div class="art"><svg viewBox="0 0 200 130" role="img" aria-label="Masaje relajante con vela y piedras">
+<g class="tw"><circle cx="25" cy="30" r="3" fill="#fff"/><circle cx="175" cy="24" r="2.5" fill="#fff"/></g>
+<ellipse cx="100" cy="118" rx="80" ry="8" fill="#000" opacity=".25"/>
+<rect x="30" y="86" width="140" height="30" rx="12" fill="#b78cff"/><rect x="30" y="86" width="140" height="10" rx="5" fill="#d3b8ff"/>
+<g class="breathe" style="transform-origin:100px 80px"><ellipse cx="100" cy="76" rx="40" ry="14" fill="#ffd9b8"/><circle cx="148" cy="74" r="12" fill="#ffd9b8"/><path d="M144 72q2 2 4 0M150 72q2 2 4 0" stroke="#333" fill="none" stroke-linecap="round"/><path d="M60 76q40-20 80 0" fill="#ff8fcf"/></g>
+<g class="hands"><text x="80" y="62" font-size="26">🙌</text></g>
+<rect x="18" y="92" width="16" height="22" rx="3" fill="#fff"/><path class="flame" d="M26 90q-6-9 0-18 6 9 0 18z" fill="#ffb347"/>
+<g fill="#6f7a8a"><ellipse cx="170" cy="108" rx="10" ry="6"/><ellipse cx="174" cy="100" rx="7" ry="4.5"/></g>
+<text x="40" y="40" font-size="20" class="bob">🌿</text><text x="150" y="48" font-size="16" class="float">⏱️</text></svg></div>
+      <div class="tk-title">Masaje de 20 minutos</div>
+      <div class="tk-cut"></div>
+      <div class="tk-txt">Veinte minutos de masaje, corazón, para que descanses. Tú eliges el sábado y después va el Choco Break, que te lo mereces.</div>
+      <div class="tk-note">Se canjea un sábado que tú elijas.</div>
+      <div class="tk-from">— Andrés 🖤</div>
+    </div>
+  </div>
+</section>
+
+<section class="card locked vale" id="vale-paseo" style="--v1:#ffb347;--v2:#ff8fcf">
+  <div class="reveal"><h2>🎟️ Paseo en moto</h2></div>
+  <div class="lock"><b>🔒</b> Sorpresa · escanea el código para abrir</div>
+  <div class="body">
+    <div class="ticket">
+      <div class="tk-top">VALE ESPECIAL</div>
+      <div class="art"><svg viewBox="0 0 200 130" role="img" aria-label="Paseo en moto a un pueblo con luces">
+<path d="M0 98q40-40 80-10t120-20v62H0z" fill="#3d2a63"/><path d="M0 112q60-20 110 0t90-8v26H0z" fill="#2a1d48"/>
+<g stroke="#fff" fill="none" stroke-width="1.5"><path d="M10 20q45 18 90 0t90 4"/></g>
+<g class="tw"><circle cx="30" cy="31" r="4" fill="#ffe27a"/></g><g class="tw d2"><circle cx="62" cy="36" r="4" fill="#ff8fcf"/></g><g class="tw d3"><circle cx="100" cy="28" r="4" fill="#8be0ff"/></g><g class="tw"><circle cx="138" cy="33" r="4" fill="#ffe27a"/></g><g class="tw d2"><circle cx="172" cy="29" r="4" fill="#ff8fcf"/></g>
+<g fill="#e8b36b"><rect x="130" y="70" width="22" height="26"/><rect x="156" y="76" width="22" height="20"/></g><g fill="#c0392b"><path d="M127 70l14-14 14 14zM153 76l14-12 14 12z"/></g>
+<g class="ride"><circle cx="58" cy="108" r="11" fill="#222" stroke="#fff" stroke-width="3"/><circle cx="98" cy="108" r="11" fill="#222" stroke="#fff" stroke-width="3"/><path d="M58 108l16-22h22l2 22M74 86l-4-8h-8" stroke="#ff8fcf" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="82" cy="68" r="8" fill="#ffd9b8"/><path d="M78 76l4 12 12 2" stroke="#b78cff" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="92" cy="72" r="7" fill="#ffd9b8"/><path d="M99 82l2 4" stroke="#fff" stroke-width="0"/></g>
+<text x="20" y="66" font-size="16" class="bob">🥟</text></svg></div>
+      <div class="tk-title">Paseo en moto</div>
+      <div class="tk-cut"></div>
+      <div class="tk-txt">Un paseo en moto a un pueblo decorado con sus luces, bebé, y unas empanadas para acompañar. Tú vas atrás, abrazada a mí, y el camino es lo de menos.</div>
+      <div class="tk-note">Canjeable cuando tú quieras.</div>
+      <div class="tk-from">— Andrés 🖤</div>
+    </div>
+  </div>
 </section>
 
 <div class="hint">Hecho con cariño 🖤</div>
@@ -128,16 +231,15 @@ transform:translateY(26px) rotate(var(--r)) scale(.96);transition:transform .9s 
 const C={
  playlist:{texto:"Canciones que me recuerdan a ti. Dale play cuando quieras.",link:"https://open.spotify.com/playlist/369QFBfSB2ZMPOo0dmeEoL"},
  notavoz:{texto:"Quise decírtelo con mi voz."},
- fotos:{card:"Un álbum de polaroids con nuestros momentos favoritos.",texto:"Cada foto es un pedacito de lo que más quiero en la vida.",fin:"Y lo que falta, lo vivimos juntos."},
- navidad:{texto:"Gracias por este año, mi niña hermosa.\nTe amo.\n\n— Andrés"}
+ fotos:{card:"Un álbum de polaroids con nuestros momentos favoritos.",texto:"Cada foto es un pedacito de lo que más quiero en la vida.",fin:"Y lo que falta, lo vivimos juntos."}
 };
 // [numero, pie de foto, ancho, alto]
 const P=[[1, "En mi película tú eres la protagonista", 1000, 1000], [2, "Y yo, tu espectador, admirándote", 1000, 1000], [3, "Contigo la vida se siente como una película romántica", 1000, 1000], [4, "Todo brilla, pero tú más, mi reina", 1000, 1000], [5, "Solo contigo me siento cómodo para ser así de cursi", 1000, 1000], [6, "Cada minutico contigo es más alegría para mí", 1000, 1000], [7, "Mi niña bonita bajo mil luces", 1000, 750], [8, "Me prepararon para amarte bien", 1000, 750], [9, "No prometo eternidades perfectas, pero sí momentos reales", 1000, 750], [10, "Tus ojos, y mi paz", 750, 1000], [11, "Te amo, y me gustó mucho estar contigo", 1000, 750], [12, "Quisiera viajar al futuro: dormirás en mis brazos todos los días", 750, 1000], [13, "Salió movida, pero a mí me encanta", 750, 1000], [14, "Me gustó mucho esta noche, amor", 1000, 750], [15, "Cualquier lugar es perfecto si estás a mi lado", 750, 1000], [16, "Dos miradas, un mismo lugar seguro", 1000, 750], [17, "Mi niña bonita, mi luz de esa noche", 750, 1000], [18, "Me hizo feliz que me pidieras acelerar la moto", 1000, 564], [19, "Un corazón con casco y todo", 562, 1000], [20, "Escondida en mi abrazo, y yo feliz", 564, 1000], [21, "Mi niña bonita, tan tierna con su saco de cerezas", 1000, 564], [22, "Me trae bobo, y se nota", 750, 1000], [23, "Te amo mucho mucho mucho", 750, 1000], [24, "Contigo todo se calma", 750, 1000], [25, "Dormido en tu hombro, despierto en tu sonrisa", 1000, 750], [26, "Azul, silencio y tú: mi calma", 1000, 750], [27, "Mi reina preciosa", 750, 1000], [28, "Cómo es posible que seas tan perfecta, me encantas", 750, 1000], [29, "Palomitas, cine y tú", 1000, 750], [30, "Gafas 3D, y solo te veo a ti", 1000, 750], [31, "Mientras me lleves de la mano, voy a donde sea", 562, 1000], [32, "Hermosa como de película, mi niña bonita", 750, 1000], [33, "Sin ti el tiempo es eterno, contigo pasa en un parpadeo", 750, 1000], [34, "Rema hacia donde quieras, mi amor, yo te sigo", 750, 1000], [35, "Me gustas demasiado, ¿ya te lo dije hoy?", 750, 1000], [36, "Contigo hasta un bus se vuelve un viaje bonito", 1000, 750], [37, "Cerquita, aunque el camino sea largo", 1000, 750], [38, "Tu sonrisa, y yo sin poder dejar de verla", 1000, 750], [39, "Tardes de pasto, de calma y de tu sonrisa", 1000, 750], [40, "Mi lugar seguro desde entonces", 1000, 750], [41, "Esa carita tuya me trae bobo", 1000, 563], [42, "Tu cumpleaños, mi noche favorita del año", 750, 1000], [43, "Luces azules, y la más linda eres tú", 750, 1000], [44, "Nada brilla como tú en tu día", 750, 1000], [45, "Con gorrito navideño y todo, mi niña bonita", 750, 1000], [46, "Mi Mamá Noel favorita", 750, 1000], [47, "Feliz cumpleaños, mi vida", 750, 1000], [48, "Quedarme a tu lado es mi mejor deseo", 750, 1000], [49, "Tu sonrisa ilumina más que todas esas luces", 750, 1000], [50, "Gracias por estar", 750, 1000], [51, "Tus besos son lo más rico de mi vida", 750, 1000], [52, "Mi lugar seguro, mi refugio", 1000, 750], [53, "Tranquilos, juntos, sin prisa", 1000, 750], [54, "Un beso tuyo y se detiene el cielo", 1000, 750], [55, "De paseo en moto con mi reina", 1000, 750], [56, "Con todo el pueblo a nuestros pies", 1000, 750], [57, "Casco con casco, corazón con corazón", 1000, 750], [58, "Me encanta ser aletoso cuando voy por ti", 1000, 750], [59, "Tu sonrisa de media tarde, mi cosa favorita", 750, 1000], [60, "Mimos de viernes en la tarde", 750, 1000], [61, "Cerquita, y sin ganas de levantarnos", 750, 1000], [62, "Eres mi crush y te quiero enamorar todos los días", 1000, 750], [63, "Eres lo más hermoso de mi vida", 1000, 750], [64, "Y yo, sin dejar de mirarte", 1000, 750], [65, "Reírme contigo es mi parte favorita del día", 1000, 750], [66, "Un pueblito, una plaza y tú", 750, 1000], [67, "Gracias por llenar de alegría cada minutico", 750, 1000], [68, "Mi lugar seguro, con iglesia y todo", 750, 1000], [69, "Un beso en la plaza y el mundo se calla", 750, 1000], [70, "Las luces de la ciudad no brillan como tú", 1000, 750], [71, "Contigo hasta una noche fría se siente tibia", 1000, 750], [72, "Besos bajo sombrillas y luces", 1000, 750], [73, "14 de febrero contigo, mi vida", 564, 1000], [74, "Contigo hasta la cena sabe más rico", 564, 1000], [75, "Me gustas demasiado, no sabes cuánto", 564, 1000], [76, "Mi cabeza en tu hombro, mi domingo perfecto", 564, 1000], [77, "Mi niña de negro, mi todo", 564, 1000], [78, "¿Vas a caminar o a robar miradas?", 564, 1000], [79, "Te ves hermosa, y lo sabes", 564, 1000], [80, "Siempre tú", 564, 1000], [81, "Mi reina, versión noche", 564, 1000], [82, "Un besito en tu mejilla, mi reina hermosa", 564, 1000], [83, "Me escondo en la capucha, pero a ti siempre te encuentro", 750, 1000], [84, "Tú eres mi película favorita", 1000, 750], [85, "Admiro más tu cara que la pantalla", 1000, 750], [86, "Noche de concierto contigo", 1000, 750], [87, "Luces moradas y tu carita de ternura", 1000, 750], [88, "Una noche para recordar", 750, 1000]];
 // ======================
-const ids=["playlist","notavoz","fotos","navidad"];
+const ids=["playlist","notavoz","fotos","vale-peli","vale-helado","vale-masaje","vale-paseo"];
 let U={};try{U=JSON.parse(localStorage.getItem("adv-u")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("adv-u",JSON.stringify(U))}catch(e){}};
-["playlist","notavoz","navidad"].forEach(k=>document.getElementById("t-"+k).textContent=C[k].texto);
+["playlist","notavoz"].forEach(k=>document.getElementById("t-"+k).textContent=C[k].texto);
 document.getElementById("t-fotoscard").textContent=C.fotos.card;
 document.getElementById("t-fotos").textContent=C.fotos.texto;
 document.getElementById("t-fin").textContent=C.fotos.fin;
